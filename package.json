@@ -1,0 +1,1 @@
+{"dependencies":{"discord.js":"^14.14.1"},"description":"x.comのポストURLをvxtwitterに変換し、日本語以外は/jaで日本語訳表示にするDiscord bot。11枚目以降のメディアは添付で追加投稿する。","engines":{"node":">=20"},"license":"MIT","main":"src/main.mjs","name":"x-vxtwitter-ja-bot","scripts":{"start":"node src/main.mjs","test":"node --test"},"type":"module","version":"1.0.0"}
